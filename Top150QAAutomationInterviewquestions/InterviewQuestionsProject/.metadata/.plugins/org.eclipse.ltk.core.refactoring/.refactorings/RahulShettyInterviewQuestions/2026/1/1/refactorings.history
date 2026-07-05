@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Section5WebDriverAPIQuestion.STringImmutable&apos; to &apos;STringObjects&apos;&#x0D;&#x0A;- Original project: &apos;RahulShettyInterviewQuestions&apos;&#x0D;&#x0A;- Original element: &apos;Section5WebDriverAPIQuestion.STringImmutable&apos;&#x0D;&#x0A;- Renamed element: &apos;Section5WebDriverAPIQuestion.STringObjects&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;STringImmutable&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/test\/java=/optional=/true=/=/maven.pomderived=/true=/=/test=/true=/&lt;Section5WebDriverAPIQuestion{STringImmutable.java[STringImmutable" matchStrategy="1" name="STringObjects" qualified="false" references="true" similarDeclarations="false" stamp="1767367117223" textual="false" version="1.0"/>
+</session>
